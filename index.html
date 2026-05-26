@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>عطارية واسواق محمد</title>
+	<link rel="stylesheet" href="styles.css">
+	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<div class="logo">عطارية<span>محمد</span></div>
+				<div class="tag">عطارة وأسواق</div>
+			</div>
+
+			<nav class="main-nav" aria-label="قائمة التنقل الرئيسية">
+				<button class="nav-toggle" aria-expanded="false">☰</button>
+				<ul class="nav-list">
+					<li><a href="#home">الرئيسية</a></li>
+					<li><a href="#products">المنتجات</a></li>
+					<li><a href="#offers">العروض</a></li>
+					<li><a href="#about">من نحن</a></li>
+					<li><a href="#contact">تواصل معنا</a></li>
+				</ul>
+			</nav>
+			<div class="cart-btn" id="cart-btn" title="السلة">
+				🛒 <span id="cart-count">0</span>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section id="home" class="hero">
+			<div class="container hero-inner">
+				<div class="hero-text">
+					<h1>عطارية واسواق محمد</h1>
+					<p class="lead">كل ما تحتاجه من مواد غذائية وعطارية في مكان واحد</p>
+					<div class="hero-actions">
+						<a class="btn primary" href="#products">تسوّق الآن</a>
+						<a class="btn outline" href="#offers">عرض اليوم</a>
+					</div>
+				</div>
+				<div class="hero-image">
+					<img src="https://via.placeholder.com/520x360/ffffff/2b6f3a?text=عطارية+محمد" alt="عطارية واسواق محمد">
+				</div>
+			</div>
+		</section>
+
+		<section class="controls container">
+			<div class="search-wrap">
+				<input id="search" placeholder="ابحث عن منتج، مثال: زعتر" aria-label="بحث عن منتجات">
+			</div>
+			<div class="filters">
+				<select id="categoryFilter">
+					<option value="all">جميع الأقسام</option>
+					<option value="food">مواد غذائية</option>
+					<option value="spices">بهارات</option>
+					<option value="herbs">عطارية</option>
+					<option value="drinks">مشروبات</option>
+					<option value="sweets">حلويات</option>
+					<option value="canned">معلبات</option>
+					<option value="cleaning">منظفات</option>
+					<option value="home">احتياجات البيت</option>
+				</select>
+			</div>
+		</section>
+
+		<section id="products" class="products container">
+			<h2 class="section-title">منتجاتنا</h2>
+			<div id="products-grid" class="grid">
+				<!-- بطاقات المنتجات تُحقن هنا بواسطة JavaScript -->
+			</div>
+		</section>
+
+		<section id="offers" class="offers container">
+			<h2 class="section-title">عروض اليوم</h2>
+			<div class="offers-grid">
+				<div class="offer-card">
+					<h3>خصم 20% على البهارات المختارة</h3>
+					<p>لفترة محدودة — استفد الآن</p>
+					<a href="#products" class="btn small">تسوق العروض</a>
+				</div>
+				<div class="offer-card">
+					<h3>توصيل سريع داخل المدينة</h3>
+					<p>خدمة سريعة وموثوقة</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about container">
+			<h2 class="section-title">من نحن</h2>
+			<p>نحن "عطارية واسواق محمد" نوفر تشكيلة واسعة من المواد الغذائية والعطارية والبهارات ومنتجات العناية بالمنزل. نسعى لتقديم منتجات عالية الجودة وخدمة سريعة وودية.</p>
+		</section>
+
+		<section id="contact" class="contact container">
+			<h2 class="section-title">تواصل معنا</h2>
+			<div class="contact-grid">
+				<div>
+					<p><strong>الهاتف:</strong> <a href="tel:+966500000000">+966 50 000 0000</a></p>
+					<p><strong>واتساب:</strong> <a href="https://wa.me/966500000000" target="_blank">اضغط للدردشة</a></p>
+					<p><strong>العنوان:</strong> شارع المثال، المدينة</p>
+				</div>
+				<div class="map">
+					<iframe src="https://www.google.com/maps?q=%D8%B9%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%D8%A7%D8%B3%D9%88%D8%A7%D9%82%20%D9%85%D8%AD%D9%85%D8%AF&output=embed" loading="lazy"></iframe>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div>© 2026 عطارية واسواق محمد</div>
+			<div class="socials">تابعنا عبر: <a href="#">فيسبوك</a> - <a href="#">انستغرام</a></div>
+		</div>
+	</footer>
+
+	<div id="cart-modal" class="cart-modal hidden" aria-hidden="true">
+		<div class="cart-panel">
+			<button id="close-cart" class="close">×</button>
+			<h3>سلة المشتريات</h3>
+			<div id="cart-items"></div>
+				<div class="cart-footer">
+				<div class="total">الإجمالي: <span id="cart-total">0</span> د.ع</div>
+				<button id="checkout" class="btn primary">الدفع</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>
+
